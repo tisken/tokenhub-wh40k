@@ -1,0 +1,30 @@
+{
+  "id": "tokenhub-wh40k",
+  "title": "Token Action HUD WH40K RPG",
+  "description": "Token Action HUD for the unofficial WH40K RPG system (Rogue Trader, Dark Heresy, Deathwatch, Black Crusade, Only War): roll characteristics, skills, weapons, powers and starship actions from the token. English and Spanish.",
+  "version": "0.1.0",
+  "authors": [{ "name": "Dragug" }],
+  "url": "https://github.com/tisken/tokenhub-wh40k",
+  "manifest": "https://raw.githubusercontent.com/tisken/tokenhub-wh40k/main/module.json",
+  "download": "https://github.com/tisken/tokenhub-wh40k/archive/refs/heads/main.zip",
+  "readme": "https://github.com/tisken/tokenhub-wh40k/blob/main/README.md",
+  "compatibility": { "minimum": "14", "verified": "14.371" },
+  "esmodules": ["scripts/init.js"],
+  "languages": [
+    { "lang": "en", "name": "English", "path": "languages/en.json" },
+    { "lang": "es", "name": "Español", "path": "languages/es.json" }
+  ],
+  "relationships": {
+    "systems": [
+      { "id": "wh40k-rpg", "type": "system", "compatibility": { "minimum": "0.5.1", "verified": "0.5.1" } }
+    ],
+    "requires": [
+      {
+        "id": "token-action-hud-core",
+        "type": "module",
+        "manifest": "https://github.com/Larkinabout/fvtt-token-action-hud-core/releases/latest/download/module.json",
+        "compatibility": { "minimum": "2.1.0" }
+      }
+    ]
+  }
+}
